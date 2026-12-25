@@ -142,7 +142,7 @@ Your data may be stored on servers located in the United States (AWS, Google Clo
 
 If you have questions about this Privacy Policy, wish to exercise your rights, or need to report a data breach, contact us at:
 
-**Email:** support@dangcafe.ph (or your company email)
+**Email:** noobtech88@gmail.com
 **Mailing Address:**
 Dang Cafe POS Support
 [Your Company Address]

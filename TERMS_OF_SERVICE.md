@@ -267,7 +267,7 @@ These Terms of Service, together with the Privacy Policy, constitute the entire 
 
 For questions about these Terms of Service, please contact:
 
-**Email:** support@dangcafe.ph (or your company email)
+**Email:** noobtech88@gmail.com
 
 **Mailing Address:**
 Dang Cafe POS Support
