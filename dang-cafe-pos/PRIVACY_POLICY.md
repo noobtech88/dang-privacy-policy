@@ -13,7 +13,7 @@ The following is entered by you and stored on your Android device:
 
 - **Café profile:** café name, branch name, operating hours, and TIN (only if you enter it).
 
-- **Staff access:** owner and cashier names, and PIN codes used to sign in. PINs are stored as SHA-256 hashes, not as plain text.
+- **Staff access:** owner and cashier names, and an optional PIN (you choose whether to turn it on) used to sign in. PINs are stored as SHA-256 hashes, not as plain text.
 
 - **Menu:** item names, descriptions, prices, categories, sold-out status, and options.
 
